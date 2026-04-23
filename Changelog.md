@@ -26,3 +26,36 @@ The following page is a catalog of each version change for the randomizer.
 * 0.8.2.0 (11/06/2023): Several bug fixes have been applied. Specifically for crashes in the Sanctum, Abandoned Mines B1, and Town Center. Options to save and enter seeds are now available (stable).
 * 0.8.1.0 (18/05/2023): Fixed a dll dependency error (stable).
 * 0.8.0.0 (10/05/2023): The entire randomizer has been converted to a GUI (stable).
+
+## 0.7
+* 0.7.2.0 (14/03/2023): To prevent further crashes, the enemies which weren't originally Ghosts won't be Ghosts. Rodent-Ridden Chamber is now exempt from enemy randomization (stable).
+* 0.7.1.0 (13/03/2023): Ghosts in the Catacombs will not be randomized so as to prevent crashes (stable).
+* 0.7.0.0 (28/01/2023): Grips can now be randomized in chests (stable).
+
+## 0.6
+* 0.6.0.0 (24/01/2023): A game progression randomizer has been added (stable).
+
+## 0.5
+* 0.5.1.0 (30/09/2022): Several bug fixes and QoL improvements have been added. There is less reliance on downloading Visual Studio, anything related to psinject has been delegated to another folder, agility penalties are less strict with weapons, Dummy enemies will not be included as enemies to be fought, and bosses aren't randomized anymore due to reports of softlocking.
+* 0.5.0.1 (13/09/2022): An early room randomizer has been added (experimental).
+* 0.5.0.0 (28/08/2022): The randomizer source code has now fully migrated to C++ (stable).
+
+## 0.4
+* 0.4.0.0 (28/05/2022): Chests are now fully randomized. Any chests which have story-important items will not have their consumable items randomized (stable).
+
+## 0.3
+* 0.3.0.6 (24/05/2022): Randomized the Gems which appear in treasure chests (experimental).
+* 0.3.0.5 (22/05/2022): Randomized the Accessory which appears in treasure chests (experimental).
+* 0.3.0.4 (18/05/2022): Randomized the Armor which appears in treasure chests (experimental).
+* 0.3.0.3 (15/05/2022): Randomized the Shields which appear in treasure chests alongside their Gems. The item type for Blades will also now be randomized (experimental).
+* 0.3.0.2 (29/04/2022): Randomized the Blades which appear in treasure chests. The Dark and Evil values of Weapon Gems will also now be randomized (experimental).
+* 0.3.0.1 (23/04/2022): Randomized the Weapons which appear in treasure chests alongside their Gems (experimental).
+* 0.3.0.0 (21/04/2022): Added random drop randomization (stable). psxinject from the psximager package is now used for mpd file replacement.
+
+## 0.2
+* 0.2.0.1 (12/04/2022): Altered rooms with treasure chests so that they actually randomize (experimental).
+* 0.2.0.0 (12/04/2022): Altered rooms with treasure chests so that they actually randomize (stable).
+
+## 0.1
+* 0.1.0.1 (10/04/2022): Added random drop randomization (experimental).
+* 0.1.0.0 (04/04/2022): Basic enemy randomizer using Python.
