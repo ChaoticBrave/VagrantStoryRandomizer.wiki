@@ -1,5 +1,17 @@
-The following page is a catalog of each version change for the randomizer.
+The following page is a catalog of each previous version change for the randomizer.
 
+## 0.9
+* 0.9.0.0 (23/04/2026): So huge that the changes will need their own list (stable):
+	- Zenith QoL features.
+	- Ashley build options.
+	- Mandatory Iron Maiden option.
+	- Open world option.
+	- Break Arts randomization.
+	- Music randomization.
+	- Edited the Enemy Drops and Chest options so that players must fight Minotaur. Players will always be given Bronze, Iron and Silver keys in that order.
+	- Fixed a bug where enemies can be randomized to have an additional texture layer. RIP Ice Wolf. You died an incomplete death...
+	- Added a progress bar.
+	- A cleanup is enforced after the the randomization is done. 
 ## 0.8
 * 0.8.96.0 (11/11/2025): Added a library needed to get the randomizer working if said library hasn't been downloaded already. Ensured that the minimum HP and MP Ashley can have are 40 and 5 respectively even without the balanced option ticked (stable).
 * 0.8.95.0 (23/10/2025): Updated the area progression option so that you have to go through Catacombs and Sanctum before the location is randomized. Fixed a bug where enemy models are not randomized in the Wine Cellar. Fixed several model randomizer crashes. Fixed a bug where a seed refusing to select Enemy Stats unticks Balance Enemy Stats (stable).
