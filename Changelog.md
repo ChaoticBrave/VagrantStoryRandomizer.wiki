@@ -1,6 +1,7 @@
 The following page is a catalog of each previous version change for the randomizer.
 
 ## 0.9
+* 0.9.1.0 (29/05/2026): Added an option to change Hellhounds in the City Walls to Ice Wolves. They will have blue textures, have their Fire and Water stats swapped, and can use an Ice Breath attack. Bugs with the progress bar and the Revert to Vanilla option have been fixed. The number of chains needed to learn Battle Abilities and their risk costs can now be randomized. Risk is actually balanced now when you pick Balance Ashley's Stats. Risk is now the damage cost stat by default, though you can choose to have it randomized (stable).
 * 0.9.0.0 (23/04/2026): So huge that the changes will need their own list (stable):
 	- Zenith QoL features.
 	- Ashley build options.
